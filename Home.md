@@ -14,4 +14,5 @@
 * Extra NFC functionality: ability to write to tags, options appear when tag read: add to cart, view similar products.
 * make app look nicer
 * Some sort of NFC 'lock' that unlocks when tag is read and consumer can walk out the door
+* order product by price
 
