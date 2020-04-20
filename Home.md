@@ -9,6 +9,7 @@
 * nfc id added to firebase when creating product listing
 * can add products to cart by scanning nfc tag
 * filter products by category
+* filter products by search term
 
 ## Things need doing:
 * Extra NFC functionality: ability to write to tags, options appear when tag read: add to cart, view similar products.
